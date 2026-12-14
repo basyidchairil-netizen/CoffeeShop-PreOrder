@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="@color/card_white"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="2dp"
+    android:layout_marginStart="4dp"
+    android:layout_marginEnd="4dp"
+    android:layout_marginTop="6dp"
+    android:layout_marginBottom="6dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Top row: Queue ID badge + Customer Name + Delete Icon Button -->
+        <TextView
+            android:id="@+id/tvHistoryOrderId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:text="#001"
+            android:textColor="@color/coffee_primary"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_pill_badge"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp" />
+
+        <TextView
+            android:id="@+id/tvHistoryCustomerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/tvHistoryOrderId"
+            android:layout_toStartOf="@id/btnDeleteOrder"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:text="John Doe"
+            android:textColor="@color/coffee_dark"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/btnDeleteOrder"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            android:padding="4dp"
+            android:contentDescription="Hapus Pesanan"
+            android:src="@drawable/ic_delete"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+
+        <!-- Middle info -->
+        <TextView
+            android:id="@+id/tvHistoryMenuAndServing"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvHistoryOrderId"
+            android:layout_marginTop="8dp"
+            android:text="Kopi Susu Gula Aren • Take Away"
+            android:textColor="@color/coffee_dark"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvHistoryCustomizations"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvHistoryMenuAndServing"
+            android:layout_marginTop="2dp"
+            android:text="Add-ons: Extra Shot • Level Gula: 50%"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvHistoryNotes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvHistoryCustomizations"
+            android:layout_marginTop="2dp"
+            android:text="Catatan: - "
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <!-- Bottom row: Total Price -->
+        <TextView
+            android:id="@+id/tvHistoryTotalPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvHistoryNotes"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="8dp"
+            android:text="Rp 23.000"
+            android:textColor="@color/coffee_primary"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

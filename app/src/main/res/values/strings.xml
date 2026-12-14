@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">CoffeeShop PreOrder</string>
+    <string name="brand_title">Roast &amp; Co. Express</string>
+    <string name="hero_headline">Skip the Queue, Sip Fresh</string>
+    <string name="hero_subtitle">Pre-order your favorite handcrafted brew before you arrive.</string>
+    <string name="signature_drinks_title">Signature Drinks</string>
+    <string name="btn_hero_order">Order Now</string>
+    <string name="btn_start_order">Mulai Pre-Order Sekarang</string>
+    <string name="btn_view_history">Lihat Riwayat Pesanan</string>
+
+    <string name="menu_1_name">Kopi Susu Gula Aren</string>
+    <string name="menu_1_desc">Espresso house blend, fresh milk, organic palm sugar</string>
+    <string name="menu_1_price">Rp 18.000</string>
+
+    <string name="menu_2_name">Iced Americano</string>
+    <string name="menu_2_desc">Double shot arabica beans over crystal ice</string>
+    <string name="menu_2_price">Rp 15.000</string>
+
+    <string name="menu_3_name">Matcha Latte</string>
+    <string name="menu_3_desc">Premium Uji matcha whisked with silky milk</string>
+    <string name="menu_3_price">Rp 20.000</string>
+
+    <string-array name="drink_menu_array">
+        <item>Kopi Susu Gula Aren (Rp 18.000)</item>
+        <item>Iced Americano (Rp 15.000)</item>
+        <item>Matcha Latte (Rp 20.000)</item>
+        <item>Caramel Macchiato (Rp 22.000)</item>
+    </string-array>
+</resources>
